@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "name": "Enamul_Haq",
+      "email": "xyz@gmail.com",
+      "id": 1
+    },
+    {
+      "name": "Enamul",
+      "email": "enamul@learnwithenamul",
+      "id": 2
+    },
+    {
+      "name": "Enamul_Haq",
+      "email": "mdenamulhaque881@gmail.com",
+      "id": 3
+    },
+    {
+      "name": "Md Enamul Haque",
+      "email": "xf@gmail.com",
+      "id": 4
+    },
+    {
+      "name": "Enamul_Haq",
+      "email": "amulhaque881@gmail.com",
+      "id": 5
+    },
+    {
+      "name": "Enamul_Haq",
+      "email": "xf@gmail.com",
+      "id": 6
+    },
+    {
+      "name": "Enamul_Haq",
+      "email": "mdenamulhaque881@gmail.com",
+      "id": 7
+    }
+  ]
+}
